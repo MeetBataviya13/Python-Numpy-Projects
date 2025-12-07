@@ -111,13 +111,6 @@ Meet Bataviya
 
 - GitHub: [@MeetBataviya13](https://github.com/MeetBataviya13)
 
-## 🙏 Acknowledgments
-
-- Thanks to Streamlit for the amazing framework
-- Inspired by the classic Tic-Tac-Toe game
-
----
-
 **Enjoy the game! 🎉**
 
 If you found this project helpful, please consider giving it a ⭐ on GitHub!
