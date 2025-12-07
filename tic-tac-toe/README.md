@@ -99,6 +99,11 @@ Contributions are welcome! If you'd like to improve this project:
 - [ ] Add game history and replay functionality
 - [ ] Implement online multiplayer
 
+
+## 📝 Screenshots
+<img width="857" height="421" alt="Screenshot 2025-12-07 233532" src="https://github.com/user-attachments/assets/9b8e3898-7c98-460d-b247-4cc509a11d46" />
+<img width="890" height="883" alt="Screenshot 2025-12-07 233517" src="https://github.com/user-attachments/assets/728e5561-1fe8-4749-b20d-2f14a9122845" />
+
 ## 📄 License
 
 This project is open source and available for educational purposes only. Feel free to use, modify, and learn from this code for educational projects and personal learning.
