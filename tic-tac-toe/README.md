@@ -25,7 +25,7 @@ Before running this game, make sure you have Python installed on your system. Th
 1. **Clone the repository**
 
    ```bash
-    git clone https://github.com/MeetBataviya13/python-numpy-projects.git
+    git clone https://github.com/MeetBataviya13/Python-Numpy-Projects.git
     cd python-numpy-projects/tic-tac-toe
    ```
 
